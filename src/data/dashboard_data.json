@@ -1,0 +1,579 @@
+{
+  "summary": {
+    "totalTransactions": 100000,
+    "totalFraud": 1719,
+    "riskPercent": 1.72,
+    "totalAmount": 27612849.79
+  },
+  "fraudTrends": [
+    {
+      "month": "Jan",
+      "fraud": 14,
+      "transactions": 11819
+    },
+    {
+      "month": "Feb",
+      "fraud": 16,
+      "transactions": 11754
+    },
+    {
+      "month": "Mar",
+      "fraud": 12,
+      "transactions": 12005
+    },
+    {
+      "month": "Apr",
+      "fraud": 8,
+      "transactions": 11569
+    },
+    {
+      "month": "May",
+      "fraud": 7,
+      "transactions": 6346
+    },
+    {
+      "month": "Jun",
+      "fraud": 8,
+      "transactions": 6242
+    },
+    {
+      "month": "Jul",
+      "fraud": 16,
+      "transactions": 6925
+    },
+    {
+      "month": "Aug",
+      "fraud": 8,
+      "transactions": 6577
+    },
+    {
+      "month": "Sep",
+      "fraud": 13,
+      "transactions": 6505
+    },
+    {
+      "month": "Oct",
+      "fraud": 11,
+      "transactions": 6640
+    },
+    {
+      "month": "Nov",
+      "fraud": 16,
+      "transactions": 6735
+    },
+    {
+      "month": "Dec",
+      "fraud": 8,
+      "transactions": 6883
+    }
+  ],
+  "fraudDistribution": [
+    {
+      "name": "TRANSFER",
+      "value": 100.0,
+      "count": 137
+    }
+  ],
+  "flaggedTransactions": [
+    {
+      "id": "TXN000082",
+      "account": "****6976",
+      "amount": 4.85,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-27",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN000949",
+      "account": "****5776",
+      "amount": 10.27,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-26",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN006280",
+      "account": "****9999",
+      "amount": 2.74,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-09",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN007999",
+      "account": "****1089",
+      "amount": 10.27,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-20",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN012975",
+      "account": "****7025",
+      "amount": 3.53,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-12",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN017715",
+      "account": "****3988",
+      "amount": 3.87,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-20",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN019832",
+      "account": "****3033",
+      "amount": 2.74,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-09",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN022797",
+      "account": "****690",
+      "amount": 16.8,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-06",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN022851",
+      "account": "****4204",
+      "amount": 16.8,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-04",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN023597",
+      "account": "****7475",
+      "amount": 2.72,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-22",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN023793",
+      "account": "****792",
+      "amount": 3.28,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-22",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN023915",
+      "account": "****3906",
+      "amount": 3.96,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-04",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN024024",
+      "account": "****4596",
+      "amount": 4.85,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-01",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN025027",
+      "account": "****9893",
+      "amount": 3.63,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-24",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN028877",
+      "account": "****590",
+      "amount": 12.93,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-10",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN029120",
+      "account": "****7933",
+      "amount": 11.85,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-01",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN029348",
+      "account": "****9770",
+      "amount": 10.39,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-05",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN029844",
+      "account": "****3728",
+      "amount": 3.88,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-25",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN029974",
+      "account": "****1433",
+      "amount": 3.02,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-15",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN030282",
+      "account": "****1840",
+      "amount": 12.93,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-15",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN030882",
+      "account": "****9669",
+      "amount": 10.6,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-27",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN034189",
+      "account": "****4769",
+      "amount": 2.74,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-02",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN034843",
+      "account": "****7447",
+      "amount": 15.86,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-12",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN035000",
+      "account": "****2901",
+      "amount": 2.71,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-01",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN035162",
+      "account": "****6893",
+      "amount": 12.93,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-23",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN035519",
+      "account": "****1043",
+      "amount": 15.86,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-16",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN036649",
+      "account": "****9096",
+      "amount": 10.39,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-26",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN036929",
+      "account": "****7462",
+      "amount": 4.45,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-26",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN037504",
+      "account": "****2570",
+      "amount": 10.27,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-13",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN037874",
+      "account": "****3544",
+      "amount": 3.18,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-19",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN038022",
+      "account": "****9999",
+      "amount": 10.6,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-27",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN038725",
+      "account": "****4464",
+      "amount": 3.47,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-02",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN038727",
+      "account": "****1755",
+      "amount": 4.49,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-04",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN039761",
+      "account": "****9936",
+      "amount": 3.59,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-02",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN039988",
+      "account": "****6180",
+      "amount": 10.39,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-05",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN040341",
+      "account": "****2459",
+      "amount": 15.86,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-22",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN040614",
+      "account": "****1950",
+      "amount": 4.85,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-15",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN040680",
+      "account": "****9100",
+      "amount": 3.55,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-25",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN043223",
+      "account": "****8763",
+      "amount": 3.02,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-20",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN044288",
+      "account": "****9821",
+      "amount": 3.74,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-21",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN044656",
+      "account": "****4136",
+      "amount": 3.94,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-25",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN044935",
+      "account": "****7703",
+      "amount": 2.74,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-24",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN046699",
+      "account": "****9992",
+      "amount": 4.38,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-24",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN046822",
+      "account": "****6680",
+      "amount": 10.39,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-07",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN046837",
+      "account": "****2466",
+      "amount": 12.93,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-22",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN047206",
+      "account": "****9639",
+      "amount": 16.8,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-27",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN047705",
+      "account": "****8012",
+      "amount": 4.33,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-22",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN048092",
+      "account": "****986",
+      "amount": 4.57,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-17",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN048702",
+      "account": "****9765",
+      "amount": 17.04,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-11",
+      "description": "cycle pattern detected",
+      "riskScore": 70
+    },
+    {
+      "id": "TXN048830",
+      "account": "****7635",
+      "amount": 3.38,
+      "type": "TRANSFER",
+      "status": "High Risk",
+      "date": "2024-01-27",
+      "description": "fan_in pattern detected",
+      "riskScore": 70
+    }
+  ]
+}
